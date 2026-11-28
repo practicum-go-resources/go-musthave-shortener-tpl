@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   autotests:
-    uses: practicum-resources/workflows/.github/workflows/shortenertest.yaml@v1
+    uses: practicum-go-resources/workflows/.github/workflows/shortenertest.yaml@v1
